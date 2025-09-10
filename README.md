@@ -1,1 +1,1 @@
-# Smart-Grabage-Level-Monitoring-System
+To develop a Java desktop application that simulates smart garbage bins with real-time monitoring. The system provides alerts when bins exceed certain thresholds and allows administrators to manage bins and view activity logs.
